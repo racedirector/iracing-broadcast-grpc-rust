@@ -1,5 +1,5 @@
 use clap::{ArgAction, Parser};
-use iracing_broadcast_grpc_rust::{BroadcastService, reflection_service};
+use iracing_broadcast_grpc_service::{BroadcastService, reflection_service};
 use std::net::{IpAddr, SocketAddr};
 use tonic::transport::Server;
 
