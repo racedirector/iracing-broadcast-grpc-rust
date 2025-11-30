@@ -3,13 +3,9 @@ name = "iracing-broadcast-grpc-rust"
 version = "0.1.0"
 edition = "2024"
 
-[[bin]] # Bin to run the HelloWorld gRPC server
+[[bin]] # Bin to run the iRacing Broadcast gRPC server
 name = "iracing-broadcast-grpc-server"
 path = "src/server.rs"
-
-[[bin]] # Bin to run the HelloWorld gRPC client
-name = "iracing-broadcast-grpc-client"
-path = "src/client.rs"
 
 [dependencies]
 iracing-broadcast = "0.1"
@@ -17,6 +13,7 @@ tonic = "*"
 prost = "0.14"
 tonic-prost = "*"
 tokio = { version = "1.0", features = ["macros", "rt-multi-thread"] }
+tonic-reflection = "0.14.2"
 
 [build-dependencies]
 tonic-prost-build = "*"
